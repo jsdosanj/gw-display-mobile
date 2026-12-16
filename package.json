@@ -58,6 +58,7 @@
   },
   "private": true,
   "overrides": {
-    "uuid": "^11.1.1"
+    "uuid": "^11.1.1",
+    "@react-native/jest-preset": "0.86.0"
   }
 }
